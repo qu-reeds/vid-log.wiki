@@ -14,3 +14,4 @@
 - [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
 - [`src`](https://github.com/qu-reeds/src-log/wiki/) (Source code)
 - [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
+- [`edu`](https://github.com/qu-reeds/edu-log/wiki/) (Educational material)

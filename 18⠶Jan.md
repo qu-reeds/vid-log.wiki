@@ -14,3 +14,7 @@
 ## 29
 
 - [ ] https://youtube.com/watch?v=LlzVlqVzeD8
+
+## 30
+
+- [ ] https://epicenter.tv/episode/217/

@@ -2,6 +2,10 @@
 
 - [ ] https://icml.cc/Conferences/2017/Videos
 
+## 19
+
+- [ ] https://www.youtube.com/playlist?list=PLlMkM4tgfjnJ3I-dbhO9JTw7gNty6o_2m
+
 ## 23
 
 - [ ] https://youtube.com/watch?v=6DZjBcDfPHs

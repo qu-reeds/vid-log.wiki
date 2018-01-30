@@ -13,3 +13,4 @@
 - [`inf`](https://github.com/qu-reeds/inf-log/wiki/) (News outlets)
 - [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
 - [`src`](https://github.com/qu-reeds/src-log/wiki/) (Source code)
+- [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)

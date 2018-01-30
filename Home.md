@@ -10,6 +10,7 @@
 
 - [`web`](https://github.com/qu-reeds/web-log/wiki/) (Web links)
 - [`bio`](https://github.com/qu-reeds/bio-log/wiki/) (Bioscience)
+- [`ocu`](https://github.com/qu-reeds/ocu-log/wiki/) (ML, AI, & CV)
 - [`inf`](https://github.com/qu-reeds/inf-log/wiki/) (News outlets)
 - [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
 - [`src`](https://github.com/qu-reeds/src-log/wiki/) (Source code)

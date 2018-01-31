@@ -23,3 +23,4 @@
 
 - [ ] https://epicenter.tv/episode/217/
 - [ ] https://youtube.com/playlist?list=PLDcUM9US4XdM9_N6XUUFrhghGJ4K25bFc
+- [ ] http://videolectures.net/deeplearning2017_montreal/

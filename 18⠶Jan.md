@@ -24,4 +24,8 @@
 - [ ] [OpenMined – A Decentralised Artificial Intelligence Platform](https://www.youtube.com/watch?v=m5p5UFAboqc)
 - [ ] [Statistical Rethinking Fall 2017](https://youtube.com/playlist?list=PLDcUM9US4XdM9_N6XUUFrhghGJ4K25bFc)
 - [ ] [Deep Learning (DLSS) and Reinforcement Learning (RLSS) Summer School, Montreal 2017](http://videolectures.net/deeplearning2017_montreal/)
+
+## 31
+
 - [ ] [SC17 Invited Talks: Gordon Bell](https://www.youtube.com/watch?v=4LCXbpssV1w)
+- [ ] https://www.deconstructconf.com/2017/stephanie-hurlburt-life-business-texture-compression

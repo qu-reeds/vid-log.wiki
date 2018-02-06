@@ -15,3 +15,7 @@
 ## 5
 
 - [ ] [Geoffrey Hinton: "Does the Brain do Inverse Graphics?"](https://www.youtube.com/watch?v=TFIMqt0yT2I)
+
+## 6
+
+- [ ] [A Short Introduction to Entropy, Cross-Entropy and KL-Divergence](https://youtube.com/watch?v=ErfnhcEV1O8)

@@ -20,3 +20,7 @@
 
 - [ ] [A Short Introduction to Entropy, Cross-Entropy and KL-Divergence](https://youtube.com/watch?v=ErfnhcEV1O8)
 - [ ] [Machine Learning with R and TensorFlow](https://www.youtube.com/watch?v=atiYXm7JZv0)
+
+## 7
+
+- [x] https://www.youtube.com/watch?v=BxQw4CdxLr8

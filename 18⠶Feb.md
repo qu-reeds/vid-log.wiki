@@ -33,3 +33,7 @@
 
 - [ ] https://www.youtube.com/watch?v=r2SELabRSb8
 - [ ] https://www.youtube.com/watch?v=jFbd8kSc2xc
+
+## 11
+
+- [ ] [EuroSciPy 2017: Bayesian Optimization - Can you do better than randomly guessing parameters?](https://www.youtube.com/watch?v=ToYFc_AcKU0)

@@ -39,3 +39,4 @@
 - [ ] [EuroSciPy 2017: Bayesian Optimization - Can you do better than randomly guessing parameters?](https://www.youtube.com/watch?v=ToYFc_AcKU0)
 - [x] [Amir Husain: "The Sentient Machine: The Coming Age of Artificial Intelligence" | Talks at Google](https://www.youtube.com/watch?v=JcC5OV_oA1s)
 - [ ] [EU Parliament Artificial Intelligence Debate - Steven Pinker](https://www.youtube.com/watch?v=YMNVLr7K73M)
+- https://youtube.com/watch?v=uuPZFWJ-4bE

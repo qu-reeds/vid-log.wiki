@@ -40,3 +40,7 @@
 - [x] [Amir Husain: "The Sentient Machine: The Coming Age of Artificial Intelligence" | Talks at Google](https://www.youtube.com/watch?v=JcC5OV_oA1s)
 - [ ] [EU Parliament Artificial Intelligence Debate - Steven Pinker](https://www.youtube.com/watch?v=YMNVLr7K73M)
 - https://youtube.com/watch?v=uuPZFWJ-4bE
+
+## 14
+
+- [ ] https://youtube.com/watch?v=VezJgVEJYUk

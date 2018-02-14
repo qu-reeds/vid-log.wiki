@@ -44,3 +44,4 @@
 ## 14
 
 - [ ] https://youtube.com/watch?v=VezJgVEJYUk
+- [ ] https://www.youtube.com/watch?v=QGVzb5YXmeo

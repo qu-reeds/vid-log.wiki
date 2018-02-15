@@ -45,4 +45,4 @@
 
 - [ ] https://youtube.com/watch?v=VezJgVEJYUk
 - [ ] https://www.youtube.com/watch?v=QGVzb5YXmeo
-- [ ] https://www.youtube.com/watch?v=iHKa8F-RsEM
+- [x] https://www.youtube.com/watch?v=iHKa8F-RsEM

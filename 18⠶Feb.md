@@ -52,3 +52,4 @@
 - [ ] https://youtube.com/watch?v=bdctffTcXvg
 - [ ] https://youtube.com/watch?v=RIV_Lrc1hWs
 - [ ] https://youtube.com/watch?v=iKpu-WTj2Ko
+- [ ] https://www.youtube.com/watch?v=21W5-q5YYjw
